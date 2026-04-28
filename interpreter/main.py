@@ -28,6 +28,8 @@ class VirtualMachine:
                 return True
             if value == "false":
                 return False
+        if dtype == "FILE":
+            return str(value)
 
     def _unary_helper(self, dtype):
         return self._correct_type(dtype, self.stack.pop())
@@ -135,5 +137,17 @@ class VirtualMachine:
             
             elif op == "read":
                 self.stack.append(self._correct_type(instruction[1], input()))
+
+            elif op == "open":
+                filename = self.stack.pop()
+                self.stack.append(open(filename, "w"))
+
+            elif op == "fwrite":
+                file = self.stack.pop()
+                line = []
+                for _ in range(int(instruction[1])):
+                    line.append(self._unary_helper("S"))
+                line.reverse()
+                file.write("".join(line))
 
             instruction_pointer += 1

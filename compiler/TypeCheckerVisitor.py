@@ -253,6 +253,7 @@ class TypeCheckerVisitor(ParseTreeVisitor):
 
         if condition != DType.ERROR and condition != DType.BOOL:
             self.errors.add(ctx.IF().getSymbol(), "if condition must be boolean.")
+            return DType.ERROR
 
         self.visit(ctx.statement(0))
 
@@ -269,8 +270,32 @@ class TypeCheckerVisitor(ParseTreeVisitor):
 
         if condition != DType.ERROR and condition != DType.BOOL:
             self.errors.add(ctx.WHILE().getSymbol(), "while condition must be boolean.")
-
+            return DType.ERROR
+        
         self.visit(ctx.statement())
+
+        return None
+
+    # Visit a parse tree produced by ProjektParser#fopen.
+    def visitFopen(self, ctx:ProjektParser.FopenContext):
+        var = self.symbols[ctx.IDENTIFIER().getSymbol()]
+
+        if var != DType.FILE:
+            self.errors.add(ctx.IDENTIFIER().getSymbol(), f"'{ctx.IDENTIFIER().getText()}' must be file type.")
+            return DType.ERROR
+
+        return None
+
+    # Visit a parse tree produced by ProjektParser#fwrite.
+    def visitFwrite(self, ctx:ProjektParser.FwriteContext):
+        var = self.symbols[ctx.IDENTIFIER().getSymbol()]
+
+        if var != DType.FILE:
+            self.errors.add(ctx.IDENTIFIER().getSymbol(), f"'{ctx.IDENTIFIER().getText()}' must be file type.")
+            return DType.ERROR
+
+        for expression in ctx.expression():
+            self.visit(expression)
 
         return None
 

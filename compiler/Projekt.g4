@@ -2,7 +2,7 @@ grammar Projekt;
 
 /** The start rule; begin parsing here. */
 prog
-    : statement+;
+    : statement+ EOF ;
 
 statement
     : ';'         
@@ -13,6 +13,8 @@ statement
     | block 
     | if 
     | while 
+    | fopen ';'
+    | fwrite ';'
     ;
 
 declaration
@@ -23,6 +25,7 @@ primitive_type
     | dtype=FLOAT_TYPE
     | dtype=BOOL_TYPE
     | dtype=STRING_TYPE
+    | dtype=FILE_TYPE
     ;
 
 expression
@@ -57,11 +60,18 @@ if
 
 while
     : WHILE '(' expression ')' statement ;
+
+fopen
+    : FOPEN IDENTIFIER STRING ;
+
+fwrite
+    : FWRITE IDENTIFIER expression (',' expression)* ;
       
 INT_TYPE : 'int' ;
 FLOAT_TYPE : 'float' ;
 BOOL_TYPE : 'bool' ;
 STRING_TYPE : 'string' ;
+FILE_TYPE : 'file' ;
 INT : [0-9]+ ;
 FLOAT : [0-9]+ '.' [0-9]+ ;
 BOOL : 'true' | 'false' ;
@@ -71,6 +81,8 @@ IF : 'if' ;
 ELSE : 'else' ;
 READ : 'read' ;
 WRITE : 'write' ;
+FWRITE : 'fwrite' ;
+FOPEN : 'fopen' ;
 IDENTIFIER : [a-zA-Z][a-zA-Z0-9]* ;
 MUL : '*' ; 
 DIV : '/' ;

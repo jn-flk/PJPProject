@@ -10,55 +10,65 @@ else:
 
 def serializedATN():
     return [
-        4,1,36,142,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,
-        6,2,7,7,7,2,8,7,8,2,9,7,9,1,0,4,0,22,8,0,11,0,12,0,23,1,1,1,1,1,
-        1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1,42,8,1,
-        1,2,1,2,1,2,1,2,5,2,48,8,2,10,2,12,2,51,9,2,1,3,1,3,1,3,1,3,3,3,
-        57,8,3,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,
-        4,1,4,1,4,3,4,76,8,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,
-        1,4,1,4,1,4,1,4,1,4,1,4,1,4,5,4,96,8,4,10,4,12,4,99,9,4,1,5,1,5,
-        1,5,1,5,5,5,105,8,5,10,5,12,5,108,9,5,1,6,1,6,1,6,1,6,5,6,114,8,
-        6,10,6,12,6,117,9,6,1,7,1,7,4,7,121,8,7,11,7,12,7,122,1,7,1,7,1,
-        8,1,8,1,8,1,8,1,8,1,8,1,8,3,8,134,8,8,1,9,1,9,1,9,1,9,1,9,1,9,1,
-        9,0,1,8,10,0,2,4,6,8,10,12,14,16,18,0,4,2,0,21,22,25,25,2,0,23,24,
-        26,26,1,0,27,28,1,0,30,31,161,0,21,1,0,0,0,2,41,1,0,0,0,4,43,1,0,
-        0,0,6,56,1,0,0,0,8,75,1,0,0,0,10,100,1,0,0,0,12,109,1,0,0,0,14,118,
-        1,0,0,0,16,126,1,0,0,0,18,135,1,0,0,0,20,22,3,2,1,0,21,20,1,0,0,
-        0,22,23,1,0,0,0,23,21,1,0,0,0,23,24,1,0,0,0,24,1,1,0,0,0,25,42,5,
-        1,0,0,26,27,3,4,2,0,27,28,5,1,0,0,28,42,1,0,0,0,29,30,3,8,4,0,30,
-        31,5,1,0,0,31,42,1,0,0,0,32,33,3,10,5,0,33,34,5,1,0,0,34,42,1,0,
-        0,0,35,36,3,12,6,0,36,37,5,1,0,0,37,42,1,0,0,0,38,42,3,14,7,0,39,
-        42,3,16,8,0,40,42,3,18,9,0,41,25,1,0,0,0,41,26,1,0,0,0,41,29,1,0,
-        0,0,41,32,1,0,0,0,41,35,1,0,0,0,41,38,1,0,0,0,41,39,1,0,0,0,41,40,
-        1,0,0,0,42,3,1,0,0,0,43,44,3,6,3,0,44,49,5,20,0,0,45,46,5,2,0,0,
-        46,48,5,20,0,0,47,45,1,0,0,0,48,51,1,0,0,0,49,47,1,0,0,0,49,50,1,
-        0,0,0,50,5,1,0,0,0,51,49,1,0,0,0,52,57,5,7,0,0,53,57,5,8,0,0,54,
-        57,5,9,0,0,55,57,5,10,0,0,56,52,1,0,0,0,56,53,1,0,0,0,56,54,1,0,
-        0,0,56,55,1,0,0,0,57,7,1,0,0,0,58,59,6,4,-1,0,59,60,5,20,0,0,60,
-        61,5,29,0,0,61,76,3,8,4,9,62,63,5,34,0,0,63,76,3,8,4,8,64,65,5,24,
-        0,0,65,76,3,8,4,7,66,67,5,3,0,0,67,68,3,8,4,0,68,69,5,4,0,0,69,76,
-        1,0,0,0,70,76,5,11,0,0,71,76,5,20,0,0,72,76,5,12,0,0,73,76,5,13,
-        0,0,74,76,5,14,0,0,75,58,1,0,0,0,75,62,1,0,0,0,75,64,1,0,0,0,75,
-        66,1,0,0,0,75,70,1,0,0,0,75,71,1,0,0,0,75,72,1,0,0,0,75,73,1,0,0,
-        0,75,74,1,0,0,0,76,97,1,0,0,0,77,78,10,15,0,0,78,79,7,0,0,0,79,96,
-        3,8,4,16,80,81,10,14,0,0,81,82,7,1,0,0,82,96,3,8,4,15,83,84,10,13,
-        0,0,84,85,7,2,0,0,85,96,3,8,4,14,86,87,10,12,0,0,87,88,7,3,0,0,88,
-        96,3,8,4,13,89,90,10,11,0,0,90,91,5,32,0,0,91,96,3,8,4,12,92,93,
-        10,10,0,0,93,94,5,33,0,0,94,96,3,8,4,11,95,77,1,0,0,0,95,80,1,0,
-        0,0,95,83,1,0,0,0,95,86,1,0,0,0,95,89,1,0,0,0,95,92,1,0,0,0,96,99,
-        1,0,0,0,97,95,1,0,0,0,97,98,1,0,0,0,98,9,1,0,0,0,99,97,1,0,0,0,100,
-        101,5,18,0,0,101,106,5,20,0,0,102,103,5,2,0,0,103,105,5,20,0,0,104,
-        102,1,0,0,0,105,108,1,0,0,0,106,104,1,0,0,0,106,107,1,0,0,0,107,
-        11,1,0,0,0,108,106,1,0,0,0,109,110,5,19,0,0,110,115,3,8,4,0,111,
-        112,5,2,0,0,112,114,3,8,4,0,113,111,1,0,0,0,114,117,1,0,0,0,115,
-        113,1,0,0,0,115,116,1,0,0,0,116,13,1,0,0,0,117,115,1,0,0,0,118,120,
-        5,5,0,0,119,121,3,2,1,0,120,119,1,0,0,0,121,122,1,0,0,0,122,120,
-        1,0,0,0,122,123,1,0,0,0,123,124,1,0,0,0,124,125,5,6,0,0,125,15,1,
-        0,0,0,126,127,5,16,0,0,127,128,5,3,0,0,128,129,3,8,4,0,129,130,5,
-        4,0,0,130,133,3,2,1,0,131,132,5,17,0,0,132,134,3,2,1,0,133,131,1,
-        0,0,0,133,134,1,0,0,0,134,17,1,0,0,0,135,136,5,15,0,0,136,137,5,
-        3,0,0,137,138,3,8,4,0,138,139,5,4,0,0,139,140,3,2,1,0,140,19,1,0,
-        0,0,11,23,41,49,56,75,95,97,106,115,122,133
+        4,1,39,169,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,
+        6,2,7,7,7,2,8,7,8,2,9,7,9,2,10,7,10,2,11,7,11,1,0,4,0,26,8,0,11,
+        0,12,0,27,1,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+        1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1,54,8,1,1,2,1,2,1,2,
+        1,2,5,2,60,8,2,10,2,12,2,63,9,2,1,3,1,3,1,3,1,3,1,3,3,3,70,8,3,1,
+        4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,
+        4,3,4,89,8,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,
+        1,4,1,4,1,4,1,4,1,4,5,4,109,8,4,10,4,12,4,112,9,4,1,5,1,5,1,5,1,
+        5,5,5,118,8,5,10,5,12,5,121,9,5,1,6,1,6,1,6,1,6,5,6,127,8,6,10,6,
+        12,6,130,9,6,1,7,1,7,4,7,134,8,7,11,7,12,7,135,1,7,1,7,1,8,1,8,1,
+        8,1,8,1,8,1,8,1,8,3,8,147,8,8,1,9,1,9,1,9,1,9,1,9,1,9,1,10,1,10,
+        1,10,1,10,1,11,1,11,1,11,1,11,1,11,5,11,164,8,11,10,11,12,11,167,
+        9,11,1,11,0,1,8,12,0,2,4,6,8,10,12,14,16,18,20,22,0,4,2,0,24,25,
+        28,28,2,0,26,27,29,29,1,0,30,31,1,0,33,34,190,0,25,1,0,0,0,2,53,
+        1,0,0,0,4,55,1,0,0,0,6,69,1,0,0,0,8,88,1,0,0,0,10,113,1,0,0,0,12,
+        122,1,0,0,0,14,131,1,0,0,0,16,139,1,0,0,0,18,148,1,0,0,0,20,154,
+        1,0,0,0,22,158,1,0,0,0,24,26,3,2,1,0,25,24,1,0,0,0,26,27,1,0,0,0,
+        27,25,1,0,0,0,27,28,1,0,0,0,28,29,1,0,0,0,29,30,5,0,0,1,30,1,1,0,
+        0,0,31,54,5,1,0,0,32,33,3,4,2,0,33,34,5,1,0,0,34,54,1,0,0,0,35,36,
+        3,8,4,0,36,37,5,1,0,0,37,54,1,0,0,0,38,39,3,10,5,0,39,40,5,1,0,0,
+        40,54,1,0,0,0,41,42,3,12,6,0,42,43,5,1,0,0,43,54,1,0,0,0,44,54,3,
+        14,7,0,45,54,3,16,8,0,46,54,3,18,9,0,47,48,3,20,10,0,48,49,5,1,0,
+        0,49,54,1,0,0,0,50,51,3,22,11,0,51,52,5,1,0,0,52,54,1,0,0,0,53,31,
+        1,0,0,0,53,32,1,0,0,0,53,35,1,0,0,0,53,38,1,0,0,0,53,41,1,0,0,0,
+        53,44,1,0,0,0,53,45,1,0,0,0,53,46,1,0,0,0,53,47,1,0,0,0,53,50,1,
+        0,0,0,54,3,1,0,0,0,55,56,3,6,3,0,56,61,5,23,0,0,57,58,5,2,0,0,58,
+        60,5,23,0,0,59,57,1,0,0,0,60,63,1,0,0,0,61,59,1,0,0,0,61,62,1,0,
+        0,0,62,5,1,0,0,0,63,61,1,0,0,0,64,70,5,7,0,0,65,70,5,8,0,0,66,70,
+        5,9,0,0,67,70,5,10,0,0,68,70,5,11,0,0,69,64,1,0,0,0,69,65,1,0,0,
+        0,69,66,1,0,0,0,69,67,1,0,0,0,69,68,1,0,0,0,70,7,1,0,0,0,71,72,6,
+        4,-1,0,72,73,5,23,0,0,73,74,5,32,0,0,74,89,3,8,4,9,75,76,5,37,0,
+        0,76,89,3,8,4,8,77,78,5,27,0,0,78,89,3,8,4,7,79,80,5,3,0,0,80,81,
+        3,8,4,0,81,82,5,4,0,0,82,89,1,0,0,0,83,89,5,12,0,0,84,89,5,23,0,
+        0,85,89,5,13,0,0,86,89,5,14,0,0,87,89,5,15,0,0,88,71,1,0,0,0,88,
+        75,1,0,0,0,88,77,1,0,0,0,88,79,1,0,0,0,88,83,1,0,0,0,88,84,1,0,0,
+        0,88,85,1,0,0,0,88,86,1,0,0,0,88,87,1,0,0,0,89,110,1,0,0,0,90,91,
+        10,15,0,0,91,92,7,0,0,0,92,109,3,8,4,16,93,94,10,14,0,0,94,95,7,
+        1,0,0,95,109,3,8,4,15,96,97,10,13,0,0,97,98,7,2,0,0,98,109,3,8,4,
+        14,99,100,10,12,0,0,100,101,7,3,0,0,101,109,3,8,4,13,102,103,10,
+        11,0,0,103,104,5,35,0,0,104,109,3,8,4,12,105,106,10,10,0,0,106,107,
+        5,36,0,0,107,109,3,8,4,11,108,90,1,0,0,0,108,93,1,0,0,0,108,96,1,
+        0,0,0,108,99,1,0,0,0,108,102,1,0,0,0,108,105,1,0,0,0,109,112,1,0,
+        0,0,110,108,1,0,0,0,110,111,1,0,0,0,111,9,1,0,0,0,112,110,1,0,0,
+        0,113,114,5,19,0,0,114,119,5,23,0,0,115,116,5,2,0,0,116,118,5,23,
+        0,0,117,115,1,0,0,0,118,121,1,0,0,0,119,117,1,0,0,0,119,120,1,0,
+        0,0,120,11,1,0,0,0,121,119,1,0,0,0,122,123,5,20,0,0,123,128,3,8,
+        4,0,124,125,5,2,0,0,125,127,3,8,4,0,126,124,1,0,0,0,127,130,1,0,
+        0,0,128,126,1,0,0,0,128,129,1,0,0,0,129,13,1,0,0,0,130,128,1,0,0,
+        0,131,133,5,5,0,0,132,134,3,2,1,0,133,132,1,0,0,0,134,135,1,0,0,
+        0,135,133,1,0,0,0,135,136,1,0,0,0,136,137,1,0,0,0,137,138,5,6,0,
+        0,138,15,1,0,0,0,139,140,5,17,0,0,140,141,5,3,0,0,141,142,3,8,4,
+        0,142,143,5,4,0,0,143,146,3,2,1,0,144,145,5,18,0,0,145,147,3,2,1,
+        0,146,144,1,0,0,0,146,147,1,0,0,0,147,17,1,0,0,0,148,149,5,16,0,
+        0,149,150,5,3,0,0,150,151,3,8,4,0,151,152,5,4,0,0,152,153,3,2,1,
+        0,153,19,1,0,0,0,154,155,5,22,0,0,155,156,5,23,0,0,156,157,5,15,
+        0,0,157,21,1,0,0,0,158,159,5,21,0,0,159,160,5,23,0,0,160,165,3,8,
+        4,0,161,162,5,2,0,0,162,164,3,8,4,0,163,161,1,0,0,0,164,167,1,0,
+        0,0,165,163,1,0,0,0,165,166,1,0,0,0,166,23,1,0,0,0,167,165,1,0,0,
+        0,12,27,53,61,69,88,108,110,119,128,135,146,165
     ]
 
 class ProjektParser ( Parser ):
@@ -72,19 +82,21 @@ class ProjektParser ( Parser ):
     sharedContextCache = PredictionContextCache()
 
     literalNames = [ "<INVALID>", "';'", "','", "'('", "')'", "'{'", "'}'", 
-                     "'int'", "'float'", "'bool'", "'string'", "<INVALID>", 
-                     "<INVALID>", "<INVALID>", "<INVALID>", "'while'", "'if'", 
-                     "'else'", "'read'", "'write'", "<INVALID>", "'*'", 
-                     "'/'", "'+'", "'-'", "'%'", "'.'", "'<'", "'>'", "'='", 
-                     "'=='", "'!='", "'&&'", "'||'", "'!'" ]
+                     "'int'", "'float'", "'bool'", "'string'", "'file'", 
+                     "<INVALID>", "<INVALID>", "<INVALID>", "<INVALID>", 
+                     "'while'", "'if'", "'else'", "'read'", "'write'", "'fwrite'", 
+                     "'fopen'", "<INVALID>", "'*'", "'/'", "'+'", "'-'", 
+                     "'%'", "'.'", "'<'", "'>'", "'='", "'=='", "'!='", 
+                     "'&&'", "'||'", "'!'" ]
 
     symbolicNames = [ "<INVALID>", "<INVALID>", "<INVALID>", "<INVALID>", 
                       "<INVALID>", "<INVALID>", "<INVALID>", "INT_TYPE", 
-                      "FLOAT_TYPE", "BOOL_TYPE", "STRING_TYPE", "INT", "FLOAT", 
-                      "BOOL", "STRING", "WHILE", "IF", "ELSE", "READ", "WRITE", 
-                      "IDENTIFIER", "MUL", "DIV", "ADD", "SUB", "MOD", "CONCAT", 
-                      "LE", "GE", "ASS", "EQ", "NEQ", "AND", "OR", "NOT", 
-                      "COMMENT", "WS" ]
+                      "FLOAT_TYPE", "BOOL_TYPE", "STRING_TYPE", "FILE_TYPE", 
+                      "INT", "FLOAT", "BOOL", "STRING", "WHILE", "IF", "ELSE", 
+                      "READ", "WRITE", "FWRITE", "FOPEN", "IDENTIFIER", 
+                      "MUL", "DIV", "ADD", "SUB", "MOD", "CONCAT", "LE", 
+                      "GE", "ASS", "EQ", "NEQ", "AND", "OR", "NOT", "COMMENT", 
+                      "WS" ]
 
     RULE_prog = 0
     RULE_statement = 1
@@ -96,9 +108,12 @@ class ProjektParser ( Parser ):
     RULE_block = 7
     RULE_if = 8
     RULE_while = 9
+    RULE_fopen = 10
+    RULE_fwrite = 11
 
     ruleNames =  [ "prog", "statement", "declaration", "primitive_type", 
-                   "expression", "read", "write", "block", "if", "while" ]
+                   "expression", "read", "write", "block", "if", "while", 
+                   "fopen", "fwrite" ]
 
     EOF = Token.EOF
     T__0=1
@@ -111,32 +126,35 @@ class ProjektParser ( Parser ):
     FLOAT_TYPE=8
     BOOL_TYPE=9
     STRING_TYPE=10
-    INT=11
-    FLOAT=12
-    BOOL=13
-    STRING=14
-    WHILE=15
-    IF=16
-    ELSE=17
-    READ=18
-    WRITE=19
-    IDENTIFIER=20
-    MUL=21
-    DIV=22
-    ADD=23
-    SUB=24
-    MOD=25
-    CONCAT=26
-    LE=27
-    GE=28
-    ASS=29
-    EQ=30
-    NEQ=31
-    AND=32
-    OR=33
-    NOT=34
-    COMMENT=35
-    WS=36
+    FILE_TYPE=11
+    INT=12
+    FLOAT=13
+    BOOL=14
+    STRING=15
+    WHILE=16
+    IF=17
+    ELSE=18
+    READ=19
+    WRITE=20
+    FWRITE=21
+    FOPEN=22
+    IDENTIFIER=23
+    MUL=24
+    DIV=25
+    ADD=26
+    SUB=27
+    MOD=28
+    CONCAT=29
+    LE=30
+    GE=31
+    ASS=32
+    EQ=33
+    NEQ=34
+    AND=35
+    OR=36
+    NOT=37
+    COMMENT=38
+    WS=39
 
     def __init__(self, input:TokenStream, output:TextIO = sys.stdout):
         super().__init__(input, output)
@@ -153,6 +171,9 @@ class ProjektParser ( Parser ):
         def __init__(self, parser, parent:ParserRuleContext=None, invokingState:int=-1):
             super().__init__(parent, invokingState)
             self.parser = parser
+
+        def EOF(self):
+            return self.getToken(ProjektParser.EOF, 0)
 
         def statement(self, i:int=None):
             if i is None:
@@ -188,18 +209,20 @@ class ProjektParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 21 
+            self.state = 25 
             self._errHandler.sync(self)
             _la = self._input.LA(1)
             while True:
-                self.state = 20
+                self.state = 24
                 self.statement()
-                self.state = 23 
+                self.state = 27 
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
-                if not ((((_la) & ~0x3f) == 0 and ((1 << _la) & 17198612394) != 0)):
+                if not ((((_la) & ~0x3f) == 0 and ((1 << _la) & 137589686186) != 0)):
                     break
 
+            self.state = 29
+            self.match(ProjektParser.EOF)
         except RecognitionException as re:
             localctx.exception = re
             self._errHandler.reportError(self, re)
@@ -244,6 +267,14 @@ class ProjektParser ( Parser ):
             return self.getTypedRuleContext(ProjektParser.WhileContext,0)
 
 
+        def fopen(self):
+            return self.getTypedRuleContext(ProjektParser.FopenContext,0)
+
+
+        def fwrite(self):
+            return self.getTypedRuleContext(ProjektParser.FwriteContext,0)
+
+
         def getRuleIndex(self):
             return ProjektParser.RULE_statement
 
@@ -269,56 +300,70 @@ class ProjektParser ( Parser ):
         localctx = ProjektParser.StatementContext(self, self._ctx, self.state)
         self.enterRule(localctx, 2, self.RULE_statement)
         try:
-            self.state = 41
+            self.state = 53
             self._errHandler.sync(self)
             token = self._input.LA(1)
             if token in [1]:
                 self.enterOuterAlt(localctx, 1)
-                self.state = 25
+                self.state = 31
                 self.match(ProjektParser.T__0)
                 pass
-            elif token in [7, 8, 9, 10]:
+            elif token in [7, 8, 9, 10, 11]:
                 self.enterOuterAlt(localctx, 2)
-                self.state = 26
-                self.declaration()
-                self.state = 27
-                self.match(ProjektParser.T__0)
-                pass
-            elif token in [3, 11, 12, 13, 14, 20, 24, 34]:
-                self.enterOuterAlt(localctx, 3)
-                self.state = 29
-                self.expression(0)
-                self.state = 30
-                self.match(ProjektParser.T__0)
-                pass
-            elif token in [18]:
-                self.enterOuterAlt(localctx, 4)
                 self.state = 32
-                self.read()
+                self.declaration()
                 self.state = 33
                 self.match(ProjektParser.T__0)
                 pass
-            elif token in [19]:
-                self.enterOuterAlt(localctx, 5)
+            elif token in [3, 12, 13, 14, 15, 23, 27, 37]:
+                self.enterOuterAlt(localctx, 3)
                 self.state = 35
-                self.write()
+                self.expression(0)
                 self.state = 36
+                self.match(ProjektParser.T__0)
+                pass
+            elif token in [19]:
+                self.enterOuterAlt(localctx, 4)
+                self.state = 38
+                self.read()
+                self.state = 39
+                self.match(ProjektParser.T__0)
+                pass
+            elif token in [20]:
+                self.enterOuterAlt(localctx, 5)
+                self.state = 41
+                self.write()
+                self.state = 42
                 self.match(ProjektParser.T__0)
                 pass
             elif token in [5]:
                 self.enterOuterAlt(localctx, 6)
-                self.state = 38
+                self.state = 44
                 self.block()
                 pass
-            elif token in [16]:
+            elif token in [17]:
                 self.enterOuterAlt(localctx, 7)
-                self.state = 39
+                self.state = 45
                 self.if_()
                 pass
-            elif token in [15]:
+            elif token in [16]:
                 self.enterOuterAlt(localctx, 8)
-                self.state = 40
+                self.state = 46
                 self.while_()
+                pass
+            elif token in [22]:
+                self.enterOuterAlt(localctx, 9)
+                self.state = 47
+                self.fopen()
+                self.state = 48
+                self.match(ProjektParser.T__0)
+                pass
+            elif token in [21]:
+                self.enterOuterAlt(localctx, 10)
+                self.state = 50
+                self.fwrite()
+                self.state = 51
+                self.match(ProjektParser.T__0)
                 pass
             else:
                 raise NoViableAltException(self)
@@ -376,19 +421,19 @@ class ProjektParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 43
+            self.state = 55
             self.primitive_type()
-            self.state = 44
+            self.state = 56
             self.match(ProjektParser.IDENTIFIER)
-            self.state = 49
+            self.state = 61
             self._errHandler.sync(self)
             _la = self._input.LA(1)
             while _la==2:
-                self.state = 45
+                self.state = 57
                 self.match(ProjektParser.T__1)
-                self.state = 46
+                self.state = 58
                 self.match(ProjektParser.IDENTIFIER)
-                self.state = 51
+                self.state = 63
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
@@ -421,6 +466,9 @@ class ProjektParser ( Parser ):
         def STRING_TYPE(self):
             return self.getToken(ProjektParser.STRING_TYPE, 0)
 
+        def FILE_TYPE(self):
+            return self.getToken(ProjektParser.FILE_TYPE, 0)
+
         def getRuleIndex(self):
             return ProjektParser.RULE_primitive_type
 
@@ -446,28 +494,33 @@ class ProjektParser ( Parser ):
         localctx = ProjektParser.Primitive_typeContext(self, self._ctx, self.state)
         self.enterRule(localctx, 6, self.RULE_primitive_type)
         try:
-            self.state = 56
+            self.state = 69
             self._errHandler.sync(self)
             token = self._input.LA(1)
             if token in [7]:
                 self.enterOuterAlt(localctx, 1)
-                self.state = 52
+                self.state = 64
                 localctx.dtype = self.match(ProjektParser.INT_TYPE)
                 pass
             elif token in [8]:
                 self.enterOuterAlt(localctx, 2)
-                self.state = 53
+                self.state = 65
                 localctx.dtype = self.match(ProjektParser.FLOAT_TYPE)
                 pass
             elif token in [9]:
                 self.enterOuterAlt(localctx, 3)
-                self.state = 54
+                self.state = 66
                 localctx.dtype = self.match(ProjektParser.BOOL_TYPE)
                 pass
             elif token in [10]:
                 self.enterOuterAlt(localctx, 4)
-                self.state = 55
+                self.state = 67
                 localctx.dtype = self.match(ProjektParser.STRING_TYPE)
+                pass
+            elif token in [11]:
+                self.enterOuterAlt(localctx, 5)
+                self.state = 68
+                localctx.dtype = self.match(ProjektParser.FILE_TYPE)
                 pass
             else:
                 raise NoViableAltException(self)
@@ -937,7 +990,7 @@ class ProjektParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 75
+            self.state = 88
             self._errHandler.sync(self)
             la_ = self._interp.adaptivePredict(self._input,4,self._ctx)
             if la_ == 1:
@@ -945,11 +998,11 @@ class ProjektParser ( Parser ):
                 self._ctx = localctx
                 _prevctx = localctx
 
-                self.state = 59
+                self.state = 72
                 self.match(ProjektParser.IDENTIFIER)
-                self.state = 60
+                self.state = 73
                 localctx.op = self.match(ProjektParser.ASS)
-                self.state = 61
+                self.state = 74
                 self.expression(9)
                 pass
 
@@ -957,9 +1010,9 @@ class ProjektParser ( Parser ):
                 localctx = ProjektParser.NotContext(self, localctx)
                 self._ctx = localctx
                 _prevctx = localctx
-                self.state = 62
+                self.state = 75
                 localctx.op = self.match(ProjektParser.NOT)
-                self.state = 63
+                self.state = 76
                 self.expression(8)
                 pass
 
@@ -967,9 +1020,9 @@ class ProjektParser ( Parser ):
                 localctx = ProjektParser.UnaryMinusContext(self, localctx)
                 self._ctx = localctx
                 _prevctx = localctx
-                self.state = 64
+                self.state = 77
                 localctx.op = self.match(ProjektParser.SUB)
-                self.state = 65
+                self.state = 78
                 self.expression(7)
                 pass
 
@@ -977,11 +1030,11 @@ class ProjektParser ( Parser ):
                 localctx = ProjektParser.ParensContext(self, localctx)
                 self._ctx = localctx
                 _prevctx = localctx
-                self.state = 66
+                self.state = 79
                 self.match(ProjektParser.T__2)
-                self.state = 67
+                self.state = 80
                 self.expression(0)
-                self.state = 68
+                self.state = 81
                 self.match(ProjektParser.T__3)
                 pass
 
@@ -989,7 +1042,7 @@ class ProjektParser ( Parser ):
                 localctx = ProjektParser.IntContext(self, localctx)
                 self._ctx = localctx
                 _prevctx = localctx
-                self.state = 70
+                self.state = 83
                 self.match(ProjektParser.INT)
                 pass
 
@@ -997,7 +1050,7 @@ class ProjektParser ( Parser ):
                 localctx = ProjektParser.IdContext(self, localctx)
                 self._ctx = localctx
                 _prevctx = localctx
-                self.state = 71
+                self.state = 84
                 self.match(ProjektParser.IDENTIFIER)
                 pass
 
@@ -1005,7 +1058,7 @@ class ProjektParser ( Parser ):
                 localctx = ProjektParser.FloatContext(self, localctx)
                 self._ctx = localctx
                 _prevctx = localctx
-                self.state = 72
+                self.state = 85
                 self.match(ProjektParser.FLOAT)
                 pass
 
@@ -1013,7 +1066,7 @@ class ProjektParser ( Parser ):
                 localctx = ProjektParser.BoolContext(self, localctx)
                 self._ctx = localctx
                 _prevctx = localctx
-                self.state = 73
+                self.state = 86
                 self.match(ProjektParser.BOOL)
                 pass
 
@@ -1021,13 +1074,13 @@ class ProjektParser ( Parser ):
                 localctx = ProjektParser.StringContext(self, localctx)
                 self._ctx = localctx
                 _prevctx = localctx
-                self.state = 74
+                self.state = 87
                 self.match(ProjektParser.STRING)
                 pass
 
 
             self._ctx.stop = self._input.LT(-1)
-            self.state = 97
+            self.state = 110
             self._errHandler.sync(self)
             _alt = self._interp.adaptivePredict(self._input,6,self._ctx)
             while _alt!=2 and _alt!=ATN.INVALID_ALT_NUMBER:
@@ -1035,74 +1088,55 @@ class ProjektParser ( Parser ):
                     if self._parseListeners is not None:
                         self.triggerExitRuleEvent()
                     _prevctx = localctx
-                    self.state = 95
+                    self.state = 108
                     self._errHandler.sync(self)
                     la_ = self._interp.adaptivePredict(self._input,5,self._ctx)
                     if la_ == 1:
                         localctx = ProjektParser.MulDivModContext(self, ProjektParser.ExpressionContext(self, _parentctx, _parentState))
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_expression)
-                        self.state = 77
+                        self.state = 90
                         if not self.precpred(self._ctx, 15):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 15)")
-                        self.state = 78
+                        self.state = 91
                         localctx.op = self._input.LT(1)
                         _la = self._input.LA(1)
-                        if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 39845888) != 0)):
+                        if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 318767104) != 0)):
                             localctx.op = self._errHandler.recoverInline(self)
                         else:
                             self._errHandler.reportMatch(self)
                             self.consume()
-                        self.state = 79
+                        self.state = 92
                         self.expression(16)
                         pass
 
                     elif la_ == 2:
                         localctx = ProjektParser.AddSubConcatContext(self, ProjektParser.ExpressionContext(self, _parentctx, _parentState))
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_expression)
-                        self.state = 80
+                        self.state = 93
                         if not self.precpred(self._ctx, 14):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 14)")
-                        self.state = 81
+                        self.state = 94
                         localctx.op = self._input.LT(1)
                         _la = self._input.LA(1)
-                        if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 92274688) != 0)):
+                        if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 738197504) != 0)):
                             localctx.op = self._errHandler.recoverInline(self)
                         else:
                             self._errHandler.reportMatch(self)
                             self.consume()
-                        self.state = 82
+                        self.state = 95
                         self.expression(15)
                         pass
 
                     elif la_ == 3:
                         localctx = ProjektParser.GeLeContext(self, ProjektParser.ExpressionContext(self, _parentctx, _parentState))
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_expression)
-                        self.state = 83
+                        self.state = 96
                         if not self.precpred(self._ctx, 13):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 13)")
-                        self.state = 84
-                        localctx.op = self._input.LT(1)
-                        _la = self._input.LA(1)
-                        if not(_la==27 or _la==28):
-                            localctx.op = self._errHandler.recoverInline(self)
-                        else:
-                            self._errHandler.reportMatch(self)
-                            self.consume()
-                        self.state = 85
-                        self.expression(14)
-                        pass
-
-                    elif la_ == 4:
-                        localctx = ProjektParser.EqNeqContext(self, ProjektParser.ExpressionContext(self, _parentctx, _parentState))
-                        self.pushNewRecursionContext(localctx, _startState, self.RULE_expression)
-                        self.state = 86
-                        if not self.precpred(self._ctx, 12):
-                            from antlr4.error.Errors import FailedPredicateException
-                            raise FailedPredicateException(self, "self.precpred(self._ctx, 12)")
-                        self.state = 87
+                        self.state = 97
                         localctx.op = self._input.LT(1)
                         _la = self._input.LA(1)
                         if not(_la==30 or _la==31):
@@ -1110,38 +1144,57 @@ class ProjektParser ( Parser ):
                         else:
                             self._errHandler.reportMatch(self)
                             self.consume()
-                        self.state = 88
+                        self.state = 98
+                        self.expression(14)
+                        pass
+
+                    elif la_ == 4:
+                        localctx = ProjektParser.EqNeqContext(self, ProjektParser.ExpressionContext(self, _parentctx, _parentState))
+                        self.pushNewRecursionContext(localctx, _startState, self.RULE_expression)
+                        self.state = 99
+                        if not self.precpred(self._ctx, 12):
+                            from antlr4.error.Errors import FailedPredicateException
+                            raise FailedPredicateException(self, "self.precpred(self._ctx, 12)")
+                        self.state = 100
+                        localctx.op = self._input.LT(1)
+                        _la = self._input.LA(1)
+                        if not(_la==33 or _la==34):
+                            localctx.op = self._errHandler.recoverInline(self)
+                        else:
+                            self._errHandler.reportMatch(self)
+                            self.consume()
+                        self.state = 101
                         self.expression(13)
                         pass
 
                     elif la_ == 5:
                         localctx = ProjektParser.AndContext(self, ProjektParser.ExpressionContext(self, _parentctx, _parentState))
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_expression)
-                        self.state = 89
+                        self.state = 102
                         if not self.precpred(self._ctx, 11):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 11)")
-                        self.state = 90
+                        self.state = 103
                         localctx.op = self.match(ProjektParser.AND)
-                        self.state = 91
+                        self.state = 104
                         self.expression(12)
                         pass
 
                     elif la_ == 6:
                         localctx = ProjektParser.OrContext(self, ProjektParser.ExpressionContext(self, _parentctx, _parentState))
                         self.pushNewRecursionContext(localctx, _startState, self.RULE_expression)
-                        self.state = 92
+                        self.state = 105
                         if not self.precpred(self._ctx, 10):
                             from antlr4.error.Errors import FailedPredicateException
                             raise FailedPredicateException(self, "self.precpred(self._ctx, 10)")
-                        self.state = 93
+                        self.state = 106
                         localctx.op = self.match(ProjektParser.OR)
-                        self.state = 94
+                        self.state = 107
                         self.expression(11)
                         pass
 
              
-                self.state = 99
+                self.state = 112
                 self._errHandler.sync(self)
                 _alt = self._interp.adaptivePredict(self._input,6,self._ctx)
 
@@ -1197,19 +1250,19 @@ class ProjektParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 100
+            self.state = 113
             self.match(ProjektParser.READ)
-            self.state = 101
+            self.state = 114
             self.match(ProjektParser.IDENTIFIER)
-            self.state = 106
+            self.state = 119
             self._errHandler.sync(self)
             _la = self._input.LA(1)
             while _la==2:
-                self.state = 102
+                self.state = 115
                 self.match(ProjektParser.T__1)
-                self.state = 103
+                self.state = 116
                 self.match(ProjektParser.IDENTIFIER)
-                self.state = 108
+                self.state = 121
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
@@ -1266,19 +1319,19 @@ class ProjektParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 109
+            self.state = 122
             self.match(ProjektParser.WRITE)
-            self.state = 110
+            self.state = 123
             self.expression(0)
-            self.state = 115
+            self.state = 128
             self._errHandler.sync(self)
             _la = self._input.LA(1)
             while _la==2:
-                self.state = 111
+                self.state = 124
                 self.match(ProjektParser.T__1)
-                self.state = 112
+                self.state = 125
                 self.expression(0)
-                self.state = 117
+                self.state = 130
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
@@ -1332,21 +1385,21 @@ class ProjektParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 118
+            self.state = 131
             self.match(ProjektParser.T__4)
-            self.state = 120 
+            self.state = 133 
             self._errHandler.sync(self)
             _la = self._input.LA(1)
             while True:
-                self.state = 119
+                self.state = 132
                 self.statement()
-                self.state = 122 
+                self.state = 135 
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
-                if not ((((_la) & ~0x3f) == 0 and ((1 << _la) & 17198612394) != 0)):
+                if not ((((_la) & ~0x3f) == 0 and ((1 << _la) & 137589686186) != 0)):
                     break
 
-            self.state = 124
+            self.state = 137
             self.match(ProjektParser.T__5)
         except RecognitionException as re:
             localctx.exception = re
@@ -1407,23 +1460,23 @@ class ProjektParser ( Parser ):
         self.enterRule(localctx, 16, self.RULE_if)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 126
+            self.state = 139
             self.match(ProjektParser.IF)
-            self.state = 127
+            self.state = 140
             self.match(ProjektParser.T__2)
-            self.state = 128
+            self.state = 141
             self.expression(0)
-            self.state = 129
+            self.state = 142
             self.match(ProjektParser.T__3)
-            self.state = 130
+            self.state = 143
             self.statement()
-            self.state = 133
+            self.state = 146
             self._errHandler.sync(self)
             la_ = self._interp.adaptivePredict(self._input,10,self._ctx)
             if la_ == 1:
-                self.state = 131
+                self.state = 144
                 self.match(ProjektParser.ELSE)
-                self.state = 132
+                self.state = 145
                 self.statement()
 
 
@@ -1480,16 +1533,147 @@ class ProjektParser ( Parser ):
         self.enterRule(localctx, 18, self.RULE_while)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 135
+            self.state = 148
             self.match(ProjektParser.WHILE)
-            self.state = 136
+            self.state = 149
             self.match(ProjektParser.T__2)
-            self.state = 137
+            self.state = 150
             self.expression(0)
-            self.state = 138
+            self.state = 151
             self.match(ProjektParser.T__3)
-            self.state = 139
+            self.state = 152
             self.statement()
+        except RecognitionException as re:
+            localctx.exception = re
+            self._errHandler.reportError(self, re)
+            self._errHandler.recover(self, re)
+        finally:
+            self.exitRule()
+        return localctx
+
+
+    class FopenContext(ParserRuleContext):
+        __slots__ = 'parser'
+
+        def __init__(self, parser, parent:ParserRuleContext=None, invokingState:int=-1):
+            super().__init__(parent, invokingState)
+            self.parser = parser
+
+        def FOPEN(self):
+            return self.getToken(ProjektParser.FOPEN, 0)
+
+        def IDENTIFIER(self):
+            return self.getToken(ProjektParser.IDENTIFIER, 0)
+
+        def STRING(self):
+            return self.getToken(ProjektParser.STRING, 0)
+
+        def getRuleIndex(self):
+            return ProjektParser.RULE_fopen
+
+        def enterRule(self, listener:ParseTreeListener):
+            if hasattr( listener, "enterFopen" ):
+                listener.enterFopen(self)
+
+        def exitRule(self, listener:ParseTreeListener):
+            if hasattr( listener, "exitFopen" ):
+                listener.exitFopen(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitFopen" ):
+                return visitor.visitFopen(self)
+            else:
+                return visitor.visitChildren(self)
+
+
+
+
+    def fopen(self):
+
+        localctx = ProjektParser.FopenContext(self, self._ctx, self.state)
+        self.enterRule(localctx, 20, self.RULE_fopen)
+        try:
+            self.enterOuterAlt(localctx, 1)
+            self.state = 154
+            self.match(ProjektParser.FOPEN)
+            self.state = 155
+            self.match(ProjektParser.IDENTIFIER)
+            self.state = 156
+            self.match(ProjektParser.STRING)
+        except RecognitionException as re:
+            localctx.exception = re
+            self._errHandler.reportError(self, re)
+            self._errHandler.recover(self, re)
+        finally:
+            self.exitRule()
+        return localctx
+
+
+    class FwriteContext(ParserRuleContext):
+        __slots__ = 'parser'
+
+        def __init__(self, parser, parent:ParserRuleContext=None, invokingState:int=-1):
+            super().__init__(parent, invokingState)
+            self.parser = parser
+
+        def FWRITE(self):
+            return self.getToken(ProjektParser.FWRITE, 0)
+
+        def IDENTIFIER(self):
+            return self.getToken(ProjektParser.IDENTIFIER, 0)
+
+        def expression(self, i:int=None):
+            if i is None:
+                return self.getTypedRuleContexts(ProjektParser.ExpressionContext)
+            else:
+                return self.getTypedRuleContext(ProjektParser.ExpressionContext,i)
+
+
+        def getRuleIndex(self):
+            return ProjektParser.RULE_fwrite
+
+        def enterRule(self, listener:ParseTreeListener):
+            if hasattr( listener, "enterFwrite" ):
+                listener.enterFwrite(self)
+
+        def exitRule(self, listener:ParseTreeListener):
+            if hasattr( listener, "exitFwrite" ):
+                listener.exitFwrite(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitFwrite" ):
+                return visitor.visitFwrite(self)
+            else:
+                return visitor.visitChildren(self)
+
+
+
+
+    def fwrite(self):
+
+        localctx = ProjektParser.FwriteContext(self, self._ctx, self.state)
+        self.enterRule(localctx, 22, self.RULE_fwrite)
+        self._la = 0 # Token type
+        try:
+            self.enterOuterAlt(localctx, 1)
+            self.state = 158
+            self.match(ProjektParser.FWRITE)
+            self.state = 159
+            self.match(ProjektParser.IDENTIFIER)
+            self.state = 160
+            self.expression(0)
+            self.state = 165
+            self._errHandler.sync(self)
+            _la = self._input.LA(1)
+            while _la==2:
+                self.state = 161
+                self.match(ProjektParser.T__1)
+                self.state = 162
+                self.expression(0)
+                self.state = 167
+                self._errHandler.sync(self)
+                _la = self._input.LA(1)
+
         except RecognitionException as re:
             localctx.exception = re
             self._errHandler.reportError(self, re)

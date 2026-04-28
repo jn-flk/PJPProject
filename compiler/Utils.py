@@ -6,6 +6,7 @@ class DType(Enum):
     FLOAT = "float"
     BOOL = "bool"
     STRING = "string"
+    FILE = "file"
     ERROR = "error"
 
 

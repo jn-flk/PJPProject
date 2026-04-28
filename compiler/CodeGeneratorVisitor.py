@@ -20,13 +20,15 @@ class CodeGeneratorVisitor(ParseTreeVisitor):
             DType.INT : "0",
             DType.FLOAT : "0.0",
             DType.BOOL : "false",
-            DType.STRING : '""'
+            DType.STRING : '""',
+            DType.FILE : '""',
         }
         self.dtype_alias = {
             DType.INT : "I",
             DType.FLOAT : "F",
             DType.BOOL : "B",
-            DType.STRING : "S"
+            DType.STRING : "S",
+            DType.FILE : "FILE",
         }
         self.label_counter = 0
 
@@ -303,6 +305,28 @@ class CodeGeneratorVisitor(ParseTreeVisitor):
         code.extend(body_code)
         code.append(f"jmp {start_label}")
         code.append(f"label {end_label}")
+        return None, code
+
+    # Visit a parse tree produced by ProjektParser#fopen.
+    def visitFopen(self, ctx:ProjektParser.FopenContext):
+        identifier = ctx.IDENTIFIER()
+        code = []
+        code.append(f"push S {ctx.STRING().getText()}")
+        code.append(f"open")
+        code.append(f"save {identifier.getText()}")
+        return None, code
+
+    # Visit a parse tree produced by ProjektParser#fwrite.
+    def visitFwrite(self, ctx:ProjektParser.FwriteContext):
+        expressions = ctx.expression()
+        code = []
+
+        for expression in expressions:
+            dtype, expr_code = self.visit(expression)
+            code.extend(expr_code)
+
+        code.append(f"load {ctx.IDENTIFIER().getText()}")
+        code.append(f"fwrite {len(expressions)}")
         return None, code
 
 
