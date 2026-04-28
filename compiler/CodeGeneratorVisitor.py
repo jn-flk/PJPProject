@@ -278,16 +278,12 @@ class CodeGeneratorVisitor(ParseTreeVisitor):
         code.append(f"fjmp {else_label}")
         code.extend(body_code)
 
+        code.append(f"jmp {end_label}")
+        code.append(f"label {else_label}")
         if ctx.ELSE():
             _, else_code = self.visit(ctx.statement(1))
-            code.append(f"jmp {end_label}")
-            code.append(f"label {else_label}")
             code.extend(else_code)
-            code.append(f"label {end_label}")
-        else:
-            code.append(f"jmp {end_label}")
-            code.append(f"label {else_label}")
-            code.append(f"label {end_label}")
+        code.append(f"label {end_label}")
 
         return None, code
 

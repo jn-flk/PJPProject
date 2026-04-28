@@ -17,11 +17,15 @@ def main():
     errors = Errors()
     tree = parser.prog()
 
+    if parser.getNumberOfSyntaxErrors() != 0:
+        print("program closed with Syntax errors")
+        return
+
     visitor = TypeCheckerVisitor(errors)
     visitor.visit(tree)
 
     if not errors.is_valid():
-        print("program closed with errors")
+        print("program closed with Type errors")
         return
     
     visitor2 = CodeGeneratorVisitor()
